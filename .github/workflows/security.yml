@@ -75,4 +75,4 @@ jobs:
           languages: javascript
           queries: security-extended
       - name: Analyze and upload results
-        uses: github/codeql-action/analyze@6f2ac81f5cd81fe351a197ba0b00d91d03cd2aee
+        uses: github/codeql-action/analyze@536ab0cf61cdc964bbc218ac93b5274e7c297b2c
